@@ -1,4 +1,5 @@
 <?php
+if (!defined('IS_ADMIN_FLAG') && !is_file('includes/application_top.php')) { die('Illegal Access'); }
 /**
  * zenX Sales Report — admin.
  * Overview with profit/margin, trend, products, categories,
@@ -289,7 +290,7 @@ body.zenx-dark .zsr-note{color:#555}}
 </head>
 <body>
 <?php require DIR_WS_INCLUDES . 'header.php'; ?>
-<div class="container-fluid"><h1>zenX Sales Report <small style="font-size:14px;color:#888">v1.2.4</small></h1>
+<div class="container-fluid"><h1>zenX Sales Report <small style="font-size:14px;color:#888">v1.2.5</small></h1>
 <div class="zsr-tabs">
 <?php foreach ($tabs as $key => $label): ?>
 <a class="<?php echo $key === $tab ? 'on' : ''; ?>"
